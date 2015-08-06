@@ -25,6 +25,11 @@ try {
     }
     reader = new BufferedReader(new InputStreamReader(inputStream));
   
+    String line;
+    while ((line = reader.readLine()) != null) {
+        buffer.append(line);
+    }
+
     if (buffer.length() == 0) {
         // Como o buffer está vazio, a resposta também estará
         responseJson = null;
